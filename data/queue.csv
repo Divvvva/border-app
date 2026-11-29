@@ -101,3 +101,6 @@ ts_utc,direction,vehicle_type,queue_count,wait_minutes,oldest_wait_min,median_wa
 2026-11-29T00:49:55+00:00,exit_by,car,3,,,,belarusborder,"{""countLiveQueue"": 3, ""countBookings"": 0, ""countPriority"": 0, ""countAll"": 3}"
 2026-11-29T00:49:55+00:00,exit_by,truck,0,,,,belarusborder,"{""countLiveQueue"": 3, ""countBookings"": 0, ""countPriority"": 0, ""countAll"": 3}"
 2026-11-29T00:49:55+00:00,exit_by,bus,0,,,,belarusborder,"{""countLiveQueue"": 3, ""countBookings"": 0, ""countPriority"": 0, ""countAll"": 3}"
+2026-11-29T08:22:04+00:00,exit_by,car,59,,,,belarusborder,"{""countLiveQueue"": 59, ""countBookings"": 0, ""countPriority"": 0, ""countAll"": 59}"
+2026-11-29T08:22:04+00:00,exit_by,truck,0,,,,belarusborder,"{""countLiveQueue"": 59, ""countBookings"": 0, ""countPriority"": 0, ""countAll"": 59}"
+2026-11-29T08:22:04+00:00,exit_by,bus,0,,,,belarusborder,"{""countLiveQueue"": 59, ""countBookings"": 0, ""countPriority"": 0, ""countAll"": 59}"
